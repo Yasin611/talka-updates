@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.8-mvp",
-  "apkUrl": "https://github.com/Yasin611/talka-updates/releases/download/v1.0.8-mvp/talka-debug.apk",
-  "notes": "Tastatur-Symbol sitzt über der Bubble und schaltet sie zuverlässig ein und aus. Ein Aktualisieren-Button prüft, lädt und öffnet den Installer. Ersetzungsregeln gelten auch mit Apostroph-Endung (Grosbot'in). Längere Diktate (ab 20 s) nutzen zuerst ElevenLabs Scribe, sonst Groq. Café- und TV-Rauschen zählen nicht als Sprachbeginn; das 8-Sekunden-Limit greift weiter."
+  "versionCode": 12,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/Yasin611/talka-updates/releases/download/v1.1.0/talka-debug.apk",
+  "notes": "Eine Mikrofon-Taste: Tippen startet und beendet, Gedrückthalten blendet aus oder bricht ab. Diktat, Verlauf und Einstellungen sind getrennt. Die Aktualisieren-Taste ist in den Einstellungen."
 }
