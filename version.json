@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.1.0",
-  "apkUrl": "https://github.com/Yasin611/talka-updates/releases/download/v1.1.0/talka-debug.apk",
-  "notes": "Eine Mikrofon-Taste: Tippen startet und beendet, Gedrückthalten blendet aus oder bricht ab. Diktat, Verlauf und Einstellungen sind getrennt. Die Aktualisieren-Taste ist in den Einstellungen."
+  "versionCode": 13,
+  "versionName": "1.1.1",
+  "apkUrl": "https://github.com/Yasin611/talka-updates/releases/download/v1.1.1/talka-debug.apk",
+  "notes": "Neuer Mikrofon-Knopf. Ziehen speichert die Position; Tastatur, Enter und Eingabezeile bleiben frei. Die App hat ein ruhigeres Design."
 }
