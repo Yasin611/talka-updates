@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4-mvp",
-  "apkUrl": "https://github.com/Yasin611/talka-updates/releases/download/v1.0.4-mvp/talka-debug.apk",
-  "notes": "Automatischer Verlauf-Sync zum Mac (Texte dauerhaft, Aufnahmen komprimiert 7 Tage). Stille wird nicht mehr an die Spracherkennung geschickt (Hinweis „Nichts gehört.“), bekannte Halluzinationen wie „Altyazı M.K.“ werden entfernt. Kein zusätzlicher schwebender Bedienungshilfen-Button."
+  "versionCode": 6,
+  "versionName": "1.0.5-mvp",
+  "apkUrl": "https://github.com/Yasin611/talka-updates/releases/download/v1.0.5-mvp/talka-debug.apk",
+  "notes": "Akıcı temizleme / Flüssig bereinigen: entfernt Füllwörter, Wiederholungen und Fehlstarts, mit Abweichungs-Wächter. Review-Regeln vom Mac kommen beim Sync aufs Handy."
 }
