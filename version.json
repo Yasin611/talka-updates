@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.0.7-mvp",
-  "apkUrl": "https://github.com/Yasin611/talka-updates/releases/download/v1.0.7-mvp/talka-debug.apk",
-  "notes": "Auto-Ende nach Sprechpause (Standard 2,5 s). Tastatur bleibt aus, solange die Bubble aktiv ist; kleines Symbol daneben schaltet sie ein/aus. Entwicklermodus (Standard aus) übernimmt Korrekturen als Trainingsdaten. Sprechprofil für wiederkehrende Aussprache-Muster. Halluzinationsfilter entfernt angehängtes „M.K.“."
+  "versionCode": 9,
+  "versionName": "1.0.8-mvp",
+  "apkUrl": "https://github.com/Yasin611/talka-updates/releases/download/v1.0.8-mvp/talka-debug.apk",
+  "notes": "Tastatur-Symbol sitzt über der Bubble und schaltet ein wie aus zuverlässig. Ein Aktualisieren-Button prüft, lädt und öffnet den Installer. Ersetzungsregeln gelten auch mit Apostroph-Endung (Grosbot'in). Längere Diktate (ab 20 s) nutzen zuerst ElevenLabs Scribe, sonst Groq. Café- und TV-Rauschen zählen nicht als Sprachbeginn; das 8-Sekunden-Limit greift weiter."
 }
