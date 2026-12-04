@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2-mvp",
-  "apkUrl": "https://github.com/Yasin611/talka-updates/releases/download/v1.0.2-mvp/talka-debug.apk",
-  "notes": "Eine Bubble, Tastatur bleibt offen, MartLLM-Fallback bei Groq-Problemen, Update-Prüfung in den Einstellungen."
+  "versionCode": 4,
+  "versionName": "1.0.3-mvp",
+  "apkUrl": "https://github.com/Yasin611/talka-updates/releases/download/v1.0.3-mvp/talka-debug.apk",
+  "notes": "Neuer Anzeigename: Diktat. Nur noch eine Bubble: Aufnahme-Rückmeldung als pegelgesteuerter Ring direkt auf der Bubble. Verlauf: „Wortlaut korrigieren“. Ersetzungsregeln (gehört → gemeint) im Wörterbuch. Wortschatz-Profil aus Verlauf und Korrekturen. Regressionstest (WER + Zeichensetzung je Sprache)."
 }
