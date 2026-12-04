@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.1.3",
-  "apkUrl": "https://github.com/Yasin611/talka-updates/releases/download/v1.1.3/talka-debug.apk?v=1.1.3",
-  "notes": "Der Standard-Nachschliff korrigiert unklare Satzbauten und bewahrt Ton und Inhalt. DE + TR bekommt einen gezielten Hörhinweis für einzelne deutsche Wörter in türkischen Sätzen. Gemini ist hierfür separat und optional aktivierbar."
+  "versionCode": 16,
+  "versionName": "1.1.4",
+  "apkUrl": "https://github.com/Yasin611/talka-updates/releases/download/v1.1.4/talka-debug.apk?v=1.1.4",
+  "notes": "Deutsch-türkische Sprachwechsel werden in Auto, DE, TR und DE + TR berücksichtigt. Die Hauptsprache und die Anbieter-Einstellungen bleiben unverändert."
 }
