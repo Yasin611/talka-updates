@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6-mvp",
-  "apkUrl": "https://github.com/Yasin611/talka-updates/releases/download/v1.0.6-mvp/talka-debug.apk",
-  "notes": "Bessere Erkennung bei Umgebungslärm (Silero VAD). Halluzinationsfilter erweitert. Optionaler Hinweis „Sehr laut“. Sprechererkennung und Offline-Ersatzmodell auf Wunsch (Sprechererkennung standardmäßig aus). Verlauf nicht mehr in der Hauptnavigation."
+  "versionCode": 8,
+  "versionName": "1.0.7-mvp",
+  "apkUrl": "https://github.com/Yasin611/talka-updates/releases/download/v1.0.7-mvp/talka-debug.apk",
+  "notes": "Auto-Ende nach Sprechpause (Standard 2,5 s). Tastatur bleibt aus, solange die Bubble aktiv ist; kleines Symbol daneben schaltet sie ein/aus. Entwicklermodus (Standard aus) übernimmt Korrekturen als Trainingsdaten. Sprechprofil für wiederkehrende Aussprache-Muster. Halluzinationsfilter entfernt angehängtes „M.K.“."
 }
