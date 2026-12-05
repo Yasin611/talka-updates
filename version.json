@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "1.1.6",
-  "apkUrl": "https://github.com/Yasin611/talka-updates/releases/download/v1.1.6/talka-debug.apk?v=1.1.6",
-  "notes": "Wenn die Tastatur schließt oder das Textfeld wechselt, wird die Aufnahme verarbeitet statt verworfen. Der Text lässt sich danach zwei Minuten lang über „Kopieren“ übernehmen."
+  "versionCode": 19,
+  "versionName": "1.1.7",
+  "apkUrl": "https://github.com/Yasin611/talka-updates/releases/download/v1.1.7/talka-debug.apk?v=1.1.7",
+  "notes": "Optional: Mikrofon rechts unten am Textfeld testen. Standardmäßig aus; Ausschalten stellt die bisherige Position wieder her."
 }
