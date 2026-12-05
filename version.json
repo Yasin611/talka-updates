@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "1.1.4",
-  "apkUrl": "https://github.com/Yasin611/talka-updates/releases/download/v1.1.4/talka-debug.apk?v=1.1.4",
-  "notes": "Deutsch-türkische Sprachwechsel werden in Auto, DE, TR und DE + TR berücksichtigt. Die Hauptsprache und die Anbieter-Einstellungen bleiben unverändert."
+  "versionCode": 17,
+  "versionName": "1.1.5",
+  "apkUrl": "https://github.com/Yasin611/talka-updates/releases/download/v1.1.5/talka-debug.apk?v=1.1.5",
+  "notes": "Einrichtung vereinfacht, Sprachmodi klarer, und Aktualisieren ist leichter erreichbar."
 }
